@@ -1,0 +1,22 @@
+audience:
+  - breaker
+  - builder
+leaders:
+  - name: Jay Thakker
+    email: jayudaythakker@gmail.com
+    github: jaythakker
+  - name: Ankit Gurjargour
+    email: ankit.gurjargour@gmail.com
+level: 2
+name: OWASP Thick Client Top 10 Project
+pitch: A very brief, one-line description of your project
+repositories:
+  - name: www-project-thick-client-top-10
+    url: https://github.com/OWASP/www-project-thick-client-top-10
+    description: OWASP Foundation Web Repository
+tags:
+  - example-tag
+  - custom-tag-1
+  - custom-tag-2
+type: documentation
+website: https://owasp.org/www-project-thick-client-top-10
